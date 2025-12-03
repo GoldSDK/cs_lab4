@@ -1,0 +1,14 @@
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.AssemblyInfoInputs.cache
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.AssemblyInfo.cs
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.csproj.CoreCompileInputs.cache
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\bin\Debug\net8.0\cs_lab4-1.exe
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\bin\Debug\net8.0\cs_lab4-1.deps.json
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\bin\Debug\net8.0\cs_lab4-1.runtimeconfig.json
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\bin\Debug\net8.0\cs_lab4-1.dll
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\bin\Debug\net8.0\cs_lab4-1.pdb
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.dll
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\refint\cs_lab4-1.dll
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.pdb
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\cs_lab4-1.genruntimeconfig.cache
+C:\Users\glaznyxa\Documents\cs_labs\cs_lab4-1\cs_lab4-1\obj\Debug\net8.0\ref\cs_lab4-1.dll
